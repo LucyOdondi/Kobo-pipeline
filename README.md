@@ -12,10 +12,10 @@ Field survey data is rarely analysis-ready. Duplicate entries, reused learner ID
 
 | Programme overview | Data quality |
 |---|---|
-| ![Programme overview page](dashboard/screenshots/overview.png) | ![Data quality page](dashboard/screenshots/data-quality.png) |
+| ![Programme overview page](Dashboard/Screenshots/Programme_Overview.png) | ![Data quality page](Dashboard/Screenshots/Data_quality.png) |
 
-- [Dashboard PDF](dashboard/Learners%20Attendance%20and%20Literacy%20Survey%20Dashboard.pdf)
-- [Power BI file (.pbix)](dashboard/Learners%20Attendance%20and%20Literacy%20Survey.pbix)
+- [Dashboard PDF](Dashboard/Learners%20Attendance%20and%20Literacy%20Survey%20Dashboard.pdf)
+- [Power BI file (.pbix)](Dashboard/Learners%20Attendance%20and%20Literacy%20Survey.pbix)
 
 ## How it works
 
@@ -78,7 +78,7 @@ Defined as SQL views in `sql/indicators.sql` and as DAX measures in the Power BI
 
 ```
 Kobo-pipeline/
-├── dashboard/            Power BI file, PDF export, screenshots
+├── Dashboard/            Power BI file, PDF export, screenshots
 ├── form/                 XLSForm used to build the Kobo survey
 ├── sql/
 │   └── indicators.sql    Indicator and data quality views (MySQL)
