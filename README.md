@@ -87,7 +87,6 @@ Kobo-pipeline/
 │   ├── clean.py
 │   ├── load.py
 │   └── run_pipeline.py
-├── .env.example          Template for connection settings
 ├── requirements.txt
 └── README.md
 ```
